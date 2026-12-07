@@ -11,8 +11,8 @@ the original model.
 
 | No. | Part No. | Type | Part name | Qty. | Material | Remarks | File basename |
 | ---: | --- | --- | --- | ---: | --- | --- | --- |
-| 1 | YUBI_Lite_R_UpperPlate_QuestHolder_Innomaker | 3D-PRINTED | Upper plate + Quest holder | 1 | PLA | Right-hand standard; Innomaker camera | `YUBI_Lite_R_UpperPlate_QuestHolder_Innomaker` |
-| 2 | YUBI_Lite_L_UpperPlate_QuestHolder_Innomaker | 3D-PRINTED | Upper plate + Quest holder | 1 | PLA | Left-hand standard; Innomaker camera | `YUBI_Lite_L_UpperPlate_QuestHolder_Innomaker` |
+| 1 | YUBI_Lite_R_UpperPlate_QuestHolder_OriginalCamera | 3D-PRINTED | Upper plate + Quest holder | 1 | PLA | Right-hand glove | `YUBI_Lite_R_UpperPlate_QuestHolder_OriginalCamera` |
+| 2 | YUBI_Lite_L_UpperPlate_QuestHolder_OriginalCamera | 3D-PRINTED | Upper plate + Quest holder | 1 | PLA | Left-hand glove | `YUBI_Lite_L_UpperPlate_QuestHolder_OriginalCamera` |
 | 3 | YUBI_Lite_UnderPlate_Handle | 3D-PRINTED | Lower plate + handle | 1 | PLA | Common to both hands | `YUBI_Lite_UnderPlate_Handle` |
 | 4 | YUBI_Lite_R_Finger_R | 3D-PRINTED | Finger with gear, t30 right | 1 | PLA | Right-hand outer finger | `YUBI_Lite_R_Finger_R` |
 | 5 | YUBI_Lite_R_Finger_L | 3D-PRINTED | Finger with gear, t20 left | 1 | PLA | Right-hand inner finger | `YUBI_Lite_R_Finger_L` |
@@ -32,7 +32,7 @@ identifies the corresponding finger part.
 | ---: | --- | --- | --- | ---: | --- | --- |
 | 10 | Meta Quest 3s(128G) | STANDARD | Meta Quest 3s(128G) | 1 | [Link](https://www.meta.com/quest/quest-3s/) | Use the controller for the selected hand |
 | 11 | ENCUSB | STANDARD | AS5600-based USB encoder board | 1 | [Link](https://www.switch-science.com/products/11233) | Four M2 mounting holes; including radial magnet |
-| 12 | USB_CAMERA | STANDARD | Innomaker USB camera | 1 | [Link](https://amzn.asia/d/05MBWu53) | Camera USB cable included |
+| 12 | USB CAMERA_ELP-USBFHD01M-L180 | STANDARD | ELP camera | 1 | [Original BOM](YUBI%20Glove%20Assy_BOM.md) | Use the original camera mounting hardware |
 | 13 | USB_CABLE_ENCUSB | STANDARD | USB-C to USB-A cable, 0.5 m | 1 | [Link](https://amzn.asia/d/0iy48tzh) | Right-angle USB-C connector recommended |
 
 ## Fasteners
@@ -42,7 +42,6 @@ identifies the corresponding finger part.
 | 14 | M2 x 6 mm | Screw | 4 | ENCUSB to integrated mounting bosses |
 | 15 | M2 x 6 mm | Screw | 4 | Flaps to fingers |
 | 16 | M2.5 x 12 mm | Screw | 3 | Upper plate to lower plate |
-| 17 | M2.5 x 4 mm | Screw | 2 | Innomaker camera to upper plate |
 
 - [M2.5 screw set](https://amzn.asia/d/0eekOX0j)
 - [M2 screw set](https://amzn.asia/d/0e6dPWLF)
@@ -51,10 +50,12 @@ The linked products are reference assortment sets; purchasing both sets is a
 convenient way to obtain the required sizes. For one glove:
 
 - use eight M2 x 6 mm screws from the M2 set: four for ENCUSB and four for the
-  flap-to-finger joints;
-- use two M2.5 x 4 mm screws from the M2.5 set for the camera; and
+  flap-to-finger joints; and
 - use three M2.5 x 12 mm screws from the M2.5 set for the upper-to-lower plate
   joint.
+
+For the camera mounting screws, follow the
+[original YUBI Glove BOM](YUBI%20Glove%20Assy_BOM.md).
 
 Other screw sizes included in the sets are not required for the standard YUBI
 Lite assembly. M2.5 x 16 mm screws may be used instead of M2.5 x 12 mm for the
@@ -74,27 +75,11 @@ overtighten.
 
 | Configuration | Upper plate | Outer finger | Inner finger | Quest controller |
 | --- | --- | --- | --- | --- |
-| Right-hand glove | `YUBI_Lite_R_UpperPlate_QuestHolder_Innomaker` | `YUBI_Lite_R_Finger_R` (`t30_R`) | `YUBI_Lite_R_Finger_L` (`t20_L`) | Right controller |
-| Left-hand glove | `YUBI_Lite_L_UpperPlate_QuestHolder_Innomaker` | `YUBI_Lite_L_Finger_L` (`t30_L`) | `YUBI_Lite_L_Finger_R` (`t20_R`) | Left controller |
+| Right-hand glove | `YUBI_Lite_R_UpperPlate_QuestHolder_OriginalCamera` | `YUBI_Lite_R_Finger_R` (`t30_R`) | `YUBI_Lite_R_Finger_L` (`t20_L`) | Right controller |
+| Left-hand glove | `YUBI_Lite_L_UpperPlate_QuestHolder_OriginalCamera` | `YUBI_Lite_L_Finger_L` (`t30_L`) | `YUBI_Lite_L_Finger_R` (`t20_R`) | Left controller |
 
 All configurations also require the common lower plate with integrated handle,
 `FLAP_R`, and `FLAP_L`.
-
-## Optional Camera Compatibility Parts
-
-These parts allow the camera specified for the original YUBI to be used with
-YUBI Lite. Each part replaces the corresponding standard `_Innomaker` upper
-plate; it is not installed in addition to it.
-
-| No. | Part No. | Type | Part name | Qty. | Material | Remarks | File basename |
-| ---: | --- | --- | --- | ---: | --- | --- | --- |
-| 101 | YUBI_Lite_R_UpperPlate_QuestHolder_OriginalCamera | 3D-PRINTED | Upper plate + Quest holder | 1 | PLA | Right-hand option; replaces item 1 | `YUBI_Lite_R_UpperPlate_QuestHolder_OriginalCamera` |
-| 102 | YUBI_Lite_L_UpperPlate_QuestHolder_OriginalCamera | 3D-PRINTED | Upper plate + Quest holder | 1 | PLA | Left-hand option; replaces item 2 | `YUBI_Lite_L_UpperPlate_QuestHolder_OriginalCamera` |
-
-The optional files are stored under
-`STEP/glove/lite/option parts/original camera/` and
-`STL/glove/lite/option parts/original camera/`. Use the original YUBI BOM and
-assembly documentation for the original camera and its mounting hardware.
 
 ## Removed or Replaced Parts
 

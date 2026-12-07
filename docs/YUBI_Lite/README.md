@@ -41,10 +41,8 @@ The Quest controller holder is integrated into the upper plate for each hand.
 The separate `HOLDER_Quest_R` and `HOLDER_Quest_L` parts and their mounting
 screws are no longer required.
 
-The standard YUBI Lite upper plate is designed for the lower-cost Innomaker
-camera and is identified by the `_Innomaker` suffix. Upper plates for the
-original YUBI camera are retained as compatibility options; they are not
-additional parts required for the standard build.
+The hand-specific upper plates use the camera specified for the original
+YUBI Glove and are identified by the `_OriginalCamera` suffix.
 
 The obsolete ESP32, universal PCB, and cable-cover mounting features have also
 been removed from the upper plate.
@@ -73,25 +71,25 @@ the [YUBI Lite BOM](../BOM/YUBI_Lite_BOM.md) for the selected product.
 
 Each YUBI Lite glove consists of:
 
-- one hand-specific `_Innomaker` upper plate with an integrated Quest holder;
+- one hand-specific `_OriginalCamera` upper plate with an integrated Quest holder;
 - one lower plate with an integrated handle;
 - two hand-specific geared fingers;
 - one right flap and one left flap;
 - one hand-specific Meta Quest Touch Plus controller;
 - one ENCUSB board and radial magnet;
-- one [selected Innomaker USB camera](https://amzn.asia/d/05MBWu53);
+- one camera specified in the [original YUBI Glove BOM](../BOM/YUBI%20Glove%20Assy_BOM.md);
 - fasteners, an anti-slip sheet, and a rubber band as listed in the BOM.
 
 ## Required Printed Parts
 
-The [STEP directory](../../STEP/glove/lite/) includes right- and left-hand
-assemblies and individual parts. Use the [STL directory](../../STL/glove/lite/)
-for the printed parts listed below. Quantities are for one glove.
+The [STEP directory](../../STEP/glove/lite/) contains individual parts. Use
+the [STL directory](../../STL/glove/lite/) for the printed parts listed below.
+Quantities are for one glove.
 
 | Printed part | Right-hand glove | Left-hand glove |
 | --- | ---: | ---: |
-| Upper plate + Quest holder, right-hand (`_Innomaker`) | 1 | - |
-| Upper plate + Quest holder, left-hand (`_Innomaker`) | - | 1 |
+| Upper plate + Quest holder, right-hand (`_OriginalCamera`) | 1 | - |
+| Upper plate + Quest holder, left-hand (`_OriginalCamera`) | - | 1 |
 | Lower plate + handle | 1 | 1 |
 | Finger with gear, `t30_R` | 1 | - |
 | Finger with gear, `t20_L` | 1 | - |
@@ -103,34 +101,20 @@ for the printed parts listed below. Quantities are for one glove.
 The handle and Quest holder are integrated features and do not have separate
 STL files.
 
-## Original YUBI Camera Compatibility Option
-
-The standard YUBI Lite build uses the Innomaker-camera upper plate. To reuse
-the camera specified for the original YUBI, replace the standard upper plate
-with the matching hand-specific compatibility part:
-
-- `YUBI_Lite_R_UpperPlate_QuestHolder_OriginalCamera`
-- `YUBI_Lite_L_UpperPlate_QuestHolder_OriginalCamera`
-
-The optional STEP files are located in
-`STEP/glove/lite/option parts/original camera/`, and the optional STL files are
-located in `STL/glove/lite/option parts/original camera/`. Select exactly one
-upper plate for each glove: either the standard `_Innomaker` part or the
-`_OriginalCamera` compatibility part. For the original camera and its mounting
-hardware, follow the original YUBI BOM and assembly documentation.
+For the camera and its mounting hardware, follow the
+[original YUBI Glove BOM](../BOM/YUBI%20Glove%20Assy_BOM.md) and assembly
+documentation.
 
 ## Assembly Notes
 
-1. Select the correct hand-specific upper plate and geared fingers. Use the
-   `_Innomaker` upper plate for the standard build or the `_OriginalCamera`
-   upper plate when using the original YUBI camera.
+1. Select the correct hand-specific `_OriginalCamera` upper plate and geared
+   fingers.
 2. Check printed holes and mating surfaces for debris before assembly.
 3. Install the ENCUSB board using four M2 x 6 mm screws. Tighten the screws
    gradually and evenly into the printed pilot holes.
 4. Attach the flaps to the fingers using four M2 x 6 mm screws.
-5. For the standard build, install the Innomaker camera using two M2.5 x 4 mm
-   screws. When using the original YUBI camera option, follow the original
-   YUBI camera mounting instructions instead.
+5. Install the camera according to the original YUBI camera mounting
+   instructions.
 6. Join the upper and lower plates using three M2.5 x 12 mm screws.
 7. Confirm that both fingers move freely and that the collars provide suitable
    axial clearance before connecting the electronics.
