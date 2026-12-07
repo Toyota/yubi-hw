@@ -2,14 +2,14 @@
 
 This BOM lists the YUBI Lite Gripper printed parts for one SO-101 arm.
 Select either the right-hand or left-hand finger pair.
-For the supported camera configurations, see the
+For the camera and assembly details, see the
 [YUBI Lite Gripper README](../YUBI_Lite_Gripper/README.md).
 
 ## 3D-Printed Parts
 
 | No. | Part No. | Type | Part name | Qty. | Material | Remarks | File basename |
 | ---: | --- | --- | --- | ---: | --- | --- | --- |
-| G1 | YUBI_Lite_Gripper_UpperPlate | 3D-PRINTED | Gripper upper plate | 1 | PLA | YUBI Lite Gripper only | `YUBI_Lite_Gripper_UpperPlate` |
+| G1 | YUBI_Lite_Gripper_UpperPlate_ELP | 3D-PRINTED | Gripper upper plate | 1 | PLA | ELP camera | `YUBI_Lite_Gripper_UpperPlate_ELP` |
 | G2 | YUBI_Lite_Gripper_UnderPlate | 3D-PRINTED | Gripper under plate | 1 | PLA | YUBI Lite Gripper only | `YUBI_Lite_Gripper_UnderPlate` |
 | G3 | YUBI_Lite_R_Gripper_Finger_R | 3D-PRINTED | Right finger | 1 | PLA | Right-hand gripper | `YUBI_Lite_R_Gripper_Finger_R` |
 | G4 | YUBI_Lite_R_Gripper_Finger_L | 3D-PRINTED | Left finger | 1 | PLA | Right-hand gripper | `YUBI_Lite_R_Gripper_Finger_L` |
@@ -26,15 +26,8 @@ finger.
 Use the [STEP directory](../../STEP/gripper/lite/) for CAD and the
 [STL directory](../../STL/gripper/lite/) for printing.
 
-### Optional ELP Camera Upper Plate
-
-| No. | Part No. | Type | Part name | Qty. | Material | Remarks | File basename |
-| ---: | --- | --- | --- | ---: | --- | --- | --- |
-| G7 | YUBI_Lite_Gripper_UpperPlate_ELP | 3D-PRINTED | Gripper upper plate | 1 | PLA | ELP camera option; replaces G1 | `YUBI_Lite_Gripper_UpperPlate_ELP` |
-
-Use G1 for the standard Innomaker camera or G7 for the ELP camera specified in
-the [original YUBI Gripper BOM](YUBI%20Gripper_DYNAMIXEL_BOM.md). Print one
-upper plate per gripper.
+G1 fits the ELP camera specified in the
+[original YUBI Gripper BOM](YUBI%20Gripper_DYNAMIXEL_BOM.md).
 
 ## SO-101 Components
 
