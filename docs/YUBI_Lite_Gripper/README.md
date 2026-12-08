@@ -43,6 +43,3 @@ The YUBI Lite Gripper files are derived from the original YUBI Gripper design.
 - Modification date: [2026-10-16]
 - Source location: https://github.com/Toyota/yubi-hw
 - License: CERN-OHL-W v2
-
-The modified CAD set provides printed parts for SO-101 integration and an
-upper plate for the ELP camera.
